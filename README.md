@@ -30,3 +30,7 @@ Authentication System :
 Login with email or username
 Session-based dashboard access
 Logout functionality with session destroy
+
+
+
+This program saves login data and works as an authenticator.
